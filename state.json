@@ -1,7 +1,7 @@
 {
  "version": 1,
  "started_ms": 1798198156066,
- "last_t": 1798238700000,
+ "last_t": 1798240500000,
  "btc_start": 50145.77,
  "report_date": "2026-12-25",
  "tg_offset": 0,
@@ -13,7 +13,7 @@
    "wins": 0,
    "losses": 0,
    "pnl": 0.0,
-   "stop_day": "2026-12-25",
+   "stop_day": "2026-12-26",
    "stops_today": 0,
    "paused_day": ""
   },
@@ -24,7 +24,7 @@
    "wins": 0,
    "losses": 0,
    "pnl": 0.0,
-   "stop_day": "2026-12-25",
+   "stop_day": "2026-12-26",
    "stops_today": 0,
    "paused_day": ""
   }
