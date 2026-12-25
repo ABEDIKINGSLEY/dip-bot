@@ -1,0 +1,36 @@
+{
+ "version": 1,
+ "started_ms": 1798198156066,
+ "last_t": 1798196400000,
+ "btc_start": 50145.77,
+ "report_date": "",
+ "tg_offset": 0,
+ "accounts": {
+  "panic": {
+   "cash": 100.0,
+   "open": [],
+   "closed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0.0,
+   "stop_day": "",
+   "stops_today": 0,
+   "paused_day": ""
+  },
+  "daily": {
+   "cash": 100.0,
+   "open": [],
+   "closed": 0,
+   "wins": 0,
+   "losses": 0,
+   "pnl": 0.0,
+   "stop_day": "",
+   "stops_today": 0,
+   "paused_day": ""
+  }
+ },
+ "today": {
+  "date": "",
+  "events": []
+ }
+}
